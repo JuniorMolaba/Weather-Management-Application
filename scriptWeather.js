@@ -1,5 +1,12 @@
-// =========================================================
-const API_KEY = "2d16ce3fe9405009677a46527f36f7f4";;
+//This project uses the OpenWeather API.
+//Setup:
+//1. Get a free API key from https://openweathermap.org/api
+//2. Open scriptWeather.js
+//3. Replace: const API_KEY = "YOUR_API_KEY_HERE";
+//4. With your own API key.
+//5. Then run the project.
+//=========================================================
+const API_KEY = "YOUR_API_KEY_HERE";;
 // =========================================================
 
 const input     = document.getElementById("cityInput");
