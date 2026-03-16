@@ -10,7 +10,7 @@ const loading   = document.getElementById("loading");
 const result    = document.getElementById("weather-result");
 
 let debounceTimer = null;
-let acIndex = -1;
+let acIndex = -1;j
 let acItems = [];
 
 // ─── WEATHER ICON MAP ──────────────────────────────────────
