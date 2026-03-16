@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WeatherCast</title>
+  <link rel="stylesheet" href="stylesWeather.css"/>
+</head>
+<body>
+
+<div class="card">
+  <h1 class="app-title">Weather<span>Cast</span></h1>
+
+  <!-- Search -->
+  <div class="search-wrapper">
+    <div class="search-box">
+      <span class="search-icon">📍</span>
+      <input
+        id="cityInput"
+        type="text"
+        placeholder="Search for a city..."
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button id="searchBtn" title="Search">🔍</button>
+    </div>
+    <div id="autocomplete-list"></div>
+  </div>
+
+  <div id="error-msg"></div>
+  <div id="loading">
+    <div class="spinner"></div><br/>Fetching weather...
+  </div>
+
+  <!-- Weather Result -->
+  <div id="weather-result">
+    <div class="city-header">
+      <div>
+        <div class="city-label" id="r-city">—</div>
+        <div class="country-label" id="r-country">—</div>
+      </div>
+      <div class="weather-icon-main" id="r-icon">—</div>
+    </div>
+
+    <div class="temp-row">
+      <div class="temp-main" id="r-temp">—</div>
+      <div class="temp-unit">°C</div>
+    </div>
+    <div class="condition-text" id="r-condition">—</div>
+    <div class="hi-lo" id="r-hilo">—</div>
+
+    <div class="details-grid">
+      <div class="detail-item">
+        <div class="detail-label">💧 Humidity</div>
+        <div class="detail-value" id="r-humidity">—</div>
+      </div>
+      <div class="detail-item">
+        <div class="detail-label">💨 Wind</div>
+        <div class="detail-value" id="r-wind">—</div>
+      </div>
+      <div class="detail-item">
+        <div class="detail-label">👁️ Visibility</div>
+        <div class="detail-value" id="r-visibility">—</div>
+      </div>
+      <div class="detail-item">
+        <div class="detail-label">🌡️ Feels Like</div>
+        <div class="detail-value" id="r-feels">—</div>
+      </div>
+    </div>
+
+    <div class="sun-row">
+      <div class="sun-item"><span>🌅</span><span id="r-sunrise">—</span></div>
+      <div class="sun-item"><span>🌇</span><span id="r-sunset">—</span></div>
+    </div>
+
+    <div class="forecast-title">5-Day Forecast</div>
+    <div class="forecast-grid" id="r-forecast"></div>
+  </div>
+
+</div>
+
+<script src="scriptWeather.js"></script>
+</body>
+</html
